@@ -1,0 +1,13 @@
+- insert:
+    - id: n8n
+      name: 'dsh-n8n'
+      config:
+        # Address of YOUR n8n server. Easiest: open the "n8n" entry in DSH and use the settings form there.
+        # (The plugin never starts or changes n8n, it only shows it.)
+        url: http://localhost:5678
+        # Page opened first ("/" lets n8n pick its own start page).
+        startPath: /
+        # n8n sends X-Frame-Options: SAMEORIGIN, so it cannot be framed directly. This loopback proxy
+        # (127.0.0.1 only) serves n8n without that header and fixes the login cookie for the frame.
+        # Change the port only if 5679 is already taken on your PC.
+        embedProxyPort: 5679

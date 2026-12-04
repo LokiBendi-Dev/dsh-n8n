@@ -1,0 +1,1 @@
+{ "meta": { "title": "n8n", "description": "Shows the n8n editor of your own server inside DeepSeek Harness (sidebar entry, persistent frame, loopback proxy that removes X-Frame-Options and fixes the login cookie)." } }
